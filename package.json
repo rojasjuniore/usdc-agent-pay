@@ -1,0 +1,26 @@
+{
+  "name": "usdc-agent-pay",
+  "version": "1.0.0",
+  "description": "OpenClaw skill for AI agents to send, receive, and manage USDC payments",
+  "main": "scripts/index.js",
+  "scripts": {
+    "balance": "node scripts/balance.js",
+    "send": "node scripts/send.js",
+    "invoice": "node scripts/invoice.js",
+    "verify": "node scripts/verify.js"
+  },
+  "keywords": [
+    "usdc",
+    "agent",
+    "payments",
+    "openclaw",
+    "moltbook",
+    "circle"
+  ],
+  "author": "JuniorClaw",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.11.0",
+    "dotenv": "^16.4.0"
+  }
+}
